@@ -7,12 +7,12 @@
     {
       "binding": "DB",
       "database_name": "ai-review",
-      "database_id": "08001300-90bc-439f-a22f-90e0465c5810"
+      "database_id": "8dc54ae4-b37d-439c-a65f-3e4a71e48ae7"
     }
   ],
   "vars": {
-    "JWT_SECRET": "super-secret-key-08001300-90bc-439f-a22f-90e0465c5810",
+    "JWT_SECRET": "su8dc54ae4-b37d-439c-a65f-3e4a71e48ae70",
     "APP_ENV": "development",
-    "GROQ_API_KEY":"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"
+    "GROQ_API_KEY":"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"
   }
 }
