@@ -1,0 +1,18 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "ai-review",
+  "main": "src/index.ts",
+  "compatibility_date": "2025-10-31",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "ai-review",
+      "database_id": "08001300-90bc-439f-a22f-90e0465c5810"
+    }
+  ],
+  "vars": {
+    "JWT_SECRET": "super-secret-key-08001300-90bc-439f-a22f-90e0465c5810",
+    "APP_ENV": "development",
+    "GROQ_API_KEY":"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"
+  }
+}
